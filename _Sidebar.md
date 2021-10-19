@@ -4,8 +4,8 @@
   * [Team Rules](https://github.com/codestates/Maat-Bab/wiki/%F0%9F%9B%A0)
 * 기획
   * [Requirements](https://github.com/codestates/Maat-Bab/wiki/Requirements)
-    * [TODO](https://github.com/codestates/Maat-Bab/issues/1)
-    * [NOT TODO](https://github.com/codestates/Maat-Bab/issues/2)
+    * [To do List](https://github.com/codestates/Maat-Bab/issues/1)
+    * [Not To do List](https://github.com/codestates/Maat-Bab/issues/2)
   * [DB Schema](https://github.com/codestates/Maat-Bab/wiki/DB-Schema)
   * [Prototype](https://github.com/codestates/Maat-Bab/wiki/Prototype)
   * [Wireframe](https://github.com/codestates/Maat-Bab/wiki/Wireframe)

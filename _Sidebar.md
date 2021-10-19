@@ -5,6 +5,7 @@
 * 기획
   * [Requirements](https://github.com/codestates/Maat-Bab/wiki/Requirements)
     * [TODO](https://github.com/codestates/Maat-Bab/issues/1)
+    * [NOT TODO](https://github.com/codestates/Maat-Bab/issues/2)
   * [DB Schema](https://github.com/codestates/Maat-Bab/wiki/DB-Schema)
   * [Prototype](https://github.com/codestates/Maat-Bab/wiki/Prototype)
   * [Wireframe](https://github.com/codestates/Maat-Bab/wiki/Wireframe)

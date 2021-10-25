@@ -1,1 +1,1 @@
-DB Schema
+[DB Schema](https://dbdiagram.io/d/617032af6239e146477a0184)

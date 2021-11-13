@@ -1,4 +1,4 @@
-###[피그마 링크](https://www.figma.com/file/gCU38twytbUdUB841vmreS/Maat-Bab?node-id=40%3A810)
+### [피그마 링크](https://www.figma.com/file/gCU38twytbUdUB841vmreS/Maat-Bab?node-id=40%3A810)
 ***
 
 # 브라우저

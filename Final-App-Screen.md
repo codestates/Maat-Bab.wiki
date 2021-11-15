@@ -7,7 +7,7 @@
 ![](https://imgur.com/uvyyJVv.gif)
 <br />
 <br />
-### 약속 참여하기
+### 맞밥 약속 참여하기
 ![](https://imgur.com/aUzGMMj.gif)
 <br />
 <br />

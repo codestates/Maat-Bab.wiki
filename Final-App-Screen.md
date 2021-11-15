@@ -1,8 +1,41 @@
-Final App Screen
-
 ## 브라우저
+### 랜딩페이지
+![](https://imgur.com/JmlyCA1.gif)
+<br />
+<br />
+### 메인페이지(맞밥 약속 조회)
+![](https://imgur.com/uvyyJVv.gif)
 
+<br />
+<br />
+### 약속 참여하기
+<br />
+<br />
+### 채팅페이지(나의 맞밥 목록 및 채팅하기, 참여자 프로필 보기)
 
+<br />
+<br />
+### 채팅 나가기 및 카드 삭제하기
+
+<br />
+<br />
+### 맞밥 약속 만들기
+
+<br />
+<br />
+### 회원가입 페이지
+![](https://imgur.com/QpmbMW0.gif)
+<br />
+<br />
+### 이메일 인증
+![](https://imgur.com/gwKOMKC.gif)
+<br />
+<br />
+### 마이페이지(회원정보 수정)
+
+<br />
+<br />
+<br />
 
 ***
 ## 모바일
@@ -28,6 +61,7 @@ Final App Screen
 <br />
 ### 로그인 및 회원가입 페이지
 ![](https://imgur.com/cRXrJ53.png) 
+<br />
 <br />
 ### 마이페이지(회원정보 수정)
 ![](https://imgur.com/HWbGTLN.png)

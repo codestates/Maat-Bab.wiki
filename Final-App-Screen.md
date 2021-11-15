@@ -8,11 +8,12 @@
 <br />
 <br />
 ### 맞밥 약속 참여하기
-![](https://imgur.com/aUzGMMj.gif)
+![](https://imgur.com/IhmSv6o.gif)
 <br />
 <br />
 ### 채팅페이지(나의 맞밥 목록 및 채팅하기, 참여자 프로필 보기)
 ![](https://imgur.com/KAXUJUn.gif)
+<br />
 ### 채팅하기
 ![](https://imgur.com/YxXJUsK.gif)
 <br />
@@ -39,7 +40,6 @@
 ![](https://imgur.com/IRAdb23.gif)
 <br />
 <br />
-<br />
 ### 소셜로그인(카카오)
 ![](https://imgur.com/Ub3IbqG.gif)
 <br />
@@ -48,7 +48,7 @@
 ![](https://imgur.com/zln1Umj.gif)
 <br />
 <br />
-
+<br />
 ***
 ## 모바일
 ### 랜딩페이지

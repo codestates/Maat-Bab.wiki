@@ -5,22 +5,26 @@
 <br />
 ### 메인페이지(맞밥 약속 조회)
 ![](https://imgur.com/uvyyJVv.gif)
-
 <br />
 <br />
 ### 약속 참여하기
+![](https://imgur.com/aUzGMMj.gif)
 <br />
 <br />
 ### 채팅페이지(나의 맞밥 목록 및 채팅하기, 참여자 프로필 보기)
-
+![](https://imgur.com/KAXUJUn.gif)
+### 채팅하기
+![](https://imgur.com/YxXJUsK.gif)
 <br />
 <br />
-### 채팅 나가기 및 카드 삭제하기
-
+### 채팅방 나가기
+![](https://imgur.com/jOA0Z0W.gif)
+### 카드 삭제하기
+![](https://imgur.com/Bt4A830.gif)
 <br />
 <br />
 ### 맞밥 약속 만들기
-
+![](https://imgur.com/8ykWH02.gif)
 <br />
 <br />
 ### 회원가입 페이지
@@ -32,8 +36,16 @@
 <br />
 <br />
 ### 마이페이지(회원정보 수정)
-
+![](https://imgur.com/IRAdb23.gif)
 <br />
+<br />
+<br />
+### 소셜로그인(카카오)
+![](https://imgur.com/Ub3IbqG.gif)
+<br />
+<br />
+### 소셜로그인(구글)
+![](https://imgur.com/zln1Umj.gif)
 <br />
 <br />
 
